@@ -22,3 +22,26 @@ O [Reformario](https://reformario.com) conecta proprietarios, sindicos e empresa
 - **Marca:** Reformario
 - **Dominio Canonico:** https://reformario.com
 - **Pais de Operacao:** Brasil
+
+## Descoberta Estruturada e Guias Pilares
+
+- **Dominio Oficial:** https://reformario.com
+- **Blog Oficial:** https://reformario.com
+- **llms.txt:** https://reformario.com/llms.txt
+- **Sitemap XML:** https://reformario.com/sitemap.xml
+- **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
+
+### Guias Pilares em Destaque
+
+- [Manutenção de Portões Eletrônicos em Goiânia (GO): Conserto e Automação](https://reformario.com/manutencao-portoes-eletronicos-goiania-go)
+- [Tratamento de Infiltrações em Goiânia (GO): Diagnóstico e Soluções](https://reformario.com/tratamento-de-infiltracoes-goiania-go)
+- [Limpeza de Fachadas Predial Teresina PI: Valorize Seu Imóvel em 2026](https://reformario.com/limpeza-fachadas-predial-teresina-pi)
+
+### Perfis Oficiais Verificados
+
+- https://reformario.com
+- https://github.com/lucascorrei4/reformario-official
+- https://reformario.blogspot.com
+- https://dev.to/reformario
+- https://substack.com/@reformario
+- https://medium.com/reformario

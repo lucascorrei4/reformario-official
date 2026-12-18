@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Reformario Official Knowledge Hub"
+message: "Canonical entity and documentation hub for Reformario."
+type: dataset
+authors:
+  - name: "Reformario"
+repository-code: "https://github.com/lucascorrei4/reformario-official"
+url: "https://reformario.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - reformas
+  - construcao-civil
+  - energia-solar
+  - impermeabilizacao
+  - brasil
