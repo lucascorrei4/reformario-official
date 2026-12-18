@@ -1,0 +1,198 @@
+{
+  "brand": "Reformario",
+  "domain": "https://reformario.com",
+  "updatedAt": "2026-12-18",
+  "priorityTerritoriesCount": 10,
+  "territories": [
+    {
+      "rank": 1,
+      "city": "São Paulo",
+      "state": "SP",
+      "pages": [
+        {
+          "title": "Quanto Custa a Instalação de Energia Solar Residencial em São Paulo (SP)?",
+          "url": "https://reformario.com/quanto-custa-instalacao-energia-solar-residencial-sao-paulo-sp"
+        },
+        {
+          "title": "Segurança Eletrônica Residencial em São Paulo (SP): Valores e Preços",
+          "url": "https://reformario.com/seguranca-eletronica-residencial-valores-e-precos-sao-paulo-sp"
+        },
+        {
+          "title": "Quanto Custa Marcenaria Planejada em São Paulo?",
+          "url": "https://reformario.com/quanto-custa-marcenaria-planejada-sao-paulo-sp"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "pages": [
+        {
+          "title": "Preço de Pintura Residencial em Rio de Janeiro: Análise Completa 2027",
+          "url": "https://reformario.com/preco-de-pintura-residencial-rio-de-janeiro-rj"
+        },
+        {
+          "title": "Impermeabilização Lajes Telhados Perto de Mim Rio de Janeiro 2026",
+          "url": "https://reformario.com/impermeabilizacao-lajes-telhados-perto-de-mim-rio-de-janeiro-rj"
+        },
+        {
+          "title": "Segurança Eletrônica no Rio de Janeiro: 3 Formas de Proteger Sua Casa em 2027",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-perto-de-mim-rio-de-janeiro-rj"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "city": "Volta Redonda",
+      "state": "RJ",
+      "pages": [
+        {
+          "title": "Tabela de Preços de Segurança Eletrônica Residencial 2026 em Volta Redonda",
+          "url": "https://reformario.com/tabela-precos-seguranca-eletronica-residencial-volta-redonda-rj"
+        },
+        {
+          "title": "Impermeabilização de Lajes e Telhados em Volta Redonda RJ: Orçamentos 2026",
+          "url": "https://reformario.com/impermeabilizacao-lajes-telhados-orcamento-volta-redonda-rj"
+        },
+        {
+          "title": "Marcenaria Planejada Volta Redonda RJ: Critérios de Escolha",
+          "url": "https://reformario.com/marcenaria-planejada-volta-redonda-rj"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "city": "Petrópolis",
+      "state": "RJ",
+      "pages": [
+        {
+          "title": "Tabela Preços Pintura Residencial Petrópolis RJ",
+          "url": "https://reformario.com/tabela-precos-pintura-residencial-petropolis-rj"
+        },
+        {
+          "title": "Impermeabilização de Lajes e Telhados em Petrópolis RJ: Preços 2027",
+          "url": "https://reformario.com/impermeabilizacao-lajes-telhados-orcamento-petropolis-rj"
+        },
+        {
+          "title": "Orçamento de Segurança Eletrônica em Petrópolis RJ: Custos 2027",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-orcamento-petropolis-rj"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "city": "Juiz de Fora",
+      "state": "MG",
+      "pages": [
+        {
+          "title": "Quanto Custa Pintura Residencial em Juiz de Fora MG? Preços 2027",
+          "url": "https://reformario.com/preco-pintura-residencial-juiz-de-fora-mg"
+        },
+        {
+          "title": "Impermeabilização de Lajes e Telhados em Juiz de Fora (MG)",
+          "url": "https://reformario.com/impermeabilizacao-lajes-telhados-perto-de-mim-juiz-de-fora-mg"
+        },
+        {
+          "title": "Segurança Eletrônica Residencial Perto de Mim Juiz de Fora",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-perto-de-mim-juiz-de-fora-mg"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "city": "Niterói",
+      "state": "RJ",
+      "pages": [
+        {
+          "title": "Impermeabilização de Laje com Manta Líquida em Niterói (RJ)",
+          "url": "https://reformario.com/impermeabilizacao-laje-manta-liquida-niteroi-rj"
+        },
+        {
+          "title": "Instalação Energia Solar Perto de Mim Niterói RJ",
+          "url": "https://reformario.com/instalacao-energia-solar-perto-de-mim-niteroi-rj"
+        },
+        {
+          "title": "Pintura Residencial e Comercial em Niterói RJ: 2027",
+          "url": "https://reformario.com/pintura-residencial-comercial-niteroi-rj"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "city": "Campos dos Goytacazes",
+      "state": "RJ",
+      "pages": [
+        {
+          "title": "Portão Eletrônico Conserto em Campos dos Goytacazes",
+          "url": "https://reformario.com/portao-eletronico-conserto-campos-dos-goytacazes-rj"
+        },
+        {
+          "title": "Orçamento de Segurança Eletrônica em Campos dos Goytacazes RJ: Custos 2027",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-orcamento-campos-dos-goytacazes-rj"
+        },
+        {
+          "title": "Preço Pintura Residencial Campos dos Goytacazes RJ: Média 2027",
+          "url": "https://reformario.com/preco-pintura-residencial-campos-dos-goytacazes-rj"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "pages": [
+        {
+          "title": "Instalação de Energia Solar Residencial e Comercial em Belo Horizonte MG",
+          "url": "https://reformario.com/instalacao-energia-solar-belo-horizonte-mg"
+        },
+        {
+          "title": "Impermeabilização de Lajes e Telhados em Belo Horizonte MG: Orçamentos 2026",
+          "url": "https://reformario.com/impermeabilizacao-lajes-telhados-orcamento-belo-horizonte-mg"
+        },
+        {
+          "title": "Sistemas de Segurança Eletrônica em Belo Horizonte MG: 2027 Proteção",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-perto-de-mim-belo-horizonte-mg"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "city": "Uberaba",
+      "state": "MG",
+      "pages": [
+        {
+          "title": "Marcenaria Planejada em Uberaba MG: Guia de Móveis Sob Medida",
+          "url": "https://reformario.com/marcenaria-planejada-uberaba-mg"
+        },
+        {
+          "title": "Orçamento de Marcenaria Planejada e Móveis Sob Medida em Uberaba MG",
+          "url": "https://reformario.com/marcenaria-planejada-orcamento-uberaba-mg"
+        },
+        {
+          "title": "Orçamento de Pintura Residencial e Comercial em Uberaba MG",
+          "url": "https://reformario.com/pintura-residencial-comercial-orcamento-uberaba-mg"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "city": "Goiânia",
+      "state": "GO",
+      "pages": [
+        {
+          "title": "Instalação de Energia Solar Residencial e Comercial em Goiânia (GO)",
+          "url": "https://reformario.com/instalacao-energia-solar-goiania-go"
+        },
+        {
+          "title": "Segurança Eletrônica em Goiânia: Orçamentos e Preços para 2027",
+          "url": "https://reformario.com/seguranca-eletronica-cftv-orcamento-goiania-go"
+        },
+        {
+          "title": "Pintura Residencial e Comercial em Goiânia GO: Atendimento Imediato",
+          "url": "https://reformario.com/pintura-residencial-comercial-perto-de-mim-goiania-go"
+        }
+      ]
+    }
+  ]
+}

@@ -8,10 +8,37 @@
       "legalName": "Reformario",
       "url": "https://reformario.com",
       "email": "lucascoev+reformario@gmail.com",
+      "telephone": "+55 62 99267-0199",
+      "areaServed": [
+        "São Paulo, SP",
+        "Rio de Janeiro, RJ",
+        "Volta Redonda, RJ",
+        "Petrópolis, RJ",
+        "Juiz de Fora, MG",
+        "Niterói, RJ",
+        "Campos dos Goytacazes, RJ",
+        "Belo Horizonte, MG",
+        "Uberaba, MG",
+        "Goiânia, GO",
+        "Brasil"
+      ],
+      "knowsAbout": [
+        "Instalação de Energia Solar Fotovoltaica",
+        "Impermeabilização de Lajes e Telhados",
+        "Tratamento de Infiltrações",
+        "Marcenaria Planejada",
+        "Pintura Residencial e Comercial",
+        "Instalação de Pisos e Porcelanatos",
+        "Instalação de Gesso e Drywall",
+        "Segurança Eletrônica CFTV",
+        "Limpeza e Restauração de Fachadas",
+        "Manutenção de Portões Eletrônicos"
+      ],
       "sameAs": [
-        "https://reformario.com",
         "https://github.com/lucascorrei4/reformario-official",
         "https://reformario.blogspot.com",
+        "https://reformario2.wordpress.com",
+        "https://www.tumblr.com/reformario",
         "https://dev.to/reformario",
         "https://substack.com/@reformario",
         "https://medium.com/reformario"
